@@ -1,0 +1,31 @@
+{
+  "name": "loanchain-contracts",
+  "version": "1.0.0",
+  "description": "LoanChain Smart Contracts - Blockchain Document Verification",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:amoy": "npx hardhat run scripts/deploy.js --network amoy",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "deploy:polygon": "npx hardhat run scripts/deploy.js --network polygon",
+    "node": "npx hardhat node",
+    "verify": "npx hardhat verify"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.19.4"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "polygon",
+    "solidity",
+    "loan",
+    "document-verification",
+    "smart-contract"
+  ],
+  "author": "LoanChain Team",
+  "license": "MIT"
+}
